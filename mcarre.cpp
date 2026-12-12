@@ -22,6 +22,14 @@ int main() {
 	c1.Deplacer(10, -5);
 	c1.Afficher();
 
+	// Question 6 : Tableau de 4 carrés
+	CCarre tab[4];
+	for (int i = 0; i < 4; i++) {
+		tab[i].Setsx(i * 10);
+		tab[i].Setsy(i * 20);
+		tab[i].Setcote(25 + i * 5);
+		tab[i].Afficher();
+	}
 
 	return 0;
 }
