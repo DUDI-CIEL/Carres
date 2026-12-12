@@ -34,6 +34,13 @@ int main() {
 	CCarre c2(100, 150, 80);
 	c2.Afficher();
 
+	// Question 8 : Allocation dynamique avec new et delete
+	CCarre* pCarre = new CCarre(200, 250, 40);
+	pCarre->Afficher();
+	pCarre->Deplacer('e', 30);
+	pCarre->Afficher();
+	delete pCarre; // Toujours libérer la mémoire !
+
 
 	return 0;
 }
