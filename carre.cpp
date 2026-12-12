@@ -14,3 +14,10 @@ int CCarre::Getsx() { return sx; }
 int CCarre::Getsy() { return sy; }
 int CCarre::GetCote() { return cote; }
 
+// Question 4
+void CCarre::Deplacer(char direction, int saut) {
+    if (direction == 'n') sy -= saut;      // Nord (haut)
+    else if (direction == 's') sy += saut; // Sud (bas)
+    else if (direction == 'o') sx -= saut; // Ouest (gauche)
+    else if (direction == 'e') sx += saut; // Est (droite)
+}
