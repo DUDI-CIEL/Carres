@@ -10,5 +10,10 @@ int main() {
 	c1.Setcote(50);
 	c1.Afficher();
 
+	// Question 3 : Test des Getters
+	cout << "Getters -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.GetCote() << endl;
+
+
+
 	return 0;
 }

@@ -11,4 +11,11 @@ public:
 	void Setsy(int sy1); // affecte la valeur sy1 a sy
 	void Setcote(int cote1);// affecte la valeur cote1 a cote
 	void Afficher(); // affiche les caracteristiques du carre
+
+	//Q3
+	int Getsx(); //retourne la coordonné de sx
+	int Getsy(); //retourne la coordonné de sy
+	int GetCote(); //retourne la coordonné du côté
+
+
 };
