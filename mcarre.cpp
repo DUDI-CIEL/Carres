@@ -30,6 +30,10 @@ int main() {
 		tab[i].Setcote(25 + i * 5);
 		tab[i].Afficher();
 	}
+	// Question 7 : Test constructeur paramétré
+	CCarre c2(100, 150, 80);
+	c2.Afficher();
+
 
 	return 0;
 }
