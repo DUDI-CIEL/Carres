@@ -1,9 +1,14 @@
 #pragma once
 
-// Question 1 : declaration de la classe CCarre
 class CCarre {
 private:
 	int sx; // coordonne de x
 	int sy; // coordonne de y
 	int cote; // longueur du cote
+
+public:
+	void Setsx(int sx1); // affecte la valeur sx1 a sx
+	void Setsy(int sy1); // affecte la valeur sy1 a sy
+	void Setcote(int cote1);// affecte la valeur cote1 a cote
+	void Afficher(); // affiche les caracteristiques du carre
 };
