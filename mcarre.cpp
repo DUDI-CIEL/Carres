@@ -14,6 +14,10 @@ int main() {
 	cout << "Getters -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.GetCote() << endl;
 
 
+	// Question 4 : Test Deplacer directionnel
+	c1.Deplacer('s', 15);
+	c1.Afficher();
+
 
 	return 0;
 }
